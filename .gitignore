@@ -1,0 +1,10 @@
+RigNavi/build/
+RigNavi/build-device/
+RigNaviKit/.build/
+DerivedData/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+*.mobileprovision
+*.p12
+.DS_Store

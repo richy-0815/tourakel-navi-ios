@@ -1,6 +1,6 @@
-RigNavi/build/
-RigNavi/build-device/
-RigNaviKit/.build/
+TourakelNavi/build/
+TourakelNavi/build-device/
+TourakelNaviKit/.build/
 DerivedData/
 .swiftpm/
 xcuserdata/

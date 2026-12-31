@@ -2,11 +2,11 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-(cd RigNaviKit && swift test)
+(cd TourakelNaviKit && swift test)
 
-xcodebuild -quiet -project RigNavi/RigNavi.xcodeproj -scheme RigNavi \
+xcodebuild -quiet -project TourakelNavi/TourakelNavi.xcodeproj -scheme TourakelNavi \
   -destination 'generic/platform=iOS Simulator' \
-  -derivedDataPath RigNavi/build -skipMacroValidation -skipPackagePluginValidation \
+  -derivedDataPath TourakelNavi/build -skipMacroValidation -skipPackagePluginValidation \
   CODE_SIGNING_ALLOWED=NO build
 
 echo "Tests und Simulator-Build erfolgreich."

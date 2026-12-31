@@ -14,4 +14,4 @@ Der eigene Code steht unter der GNU Affero General Public License v3.0 (`LICENSE
 
 ## Daten zur Laufzeit
 
-Karten: [OpenFreeMap](https://openfreemap.org), © OpenStreetMap-Mitwirkende (ODbL). Weitere Daten liefert der RigAnalyzer, dessen Quellen stehen in seinem Repository.
+Karten: [OpenFreeMap](https://openfreemap.org), © OpenStreetMap-Mitwirkende (ODbL). Weitere Daten liefert Tourakel, die Quellen stehen in dessen Repository.

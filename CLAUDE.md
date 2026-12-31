@@ -1,4 +1,4 @@
-# CLAUDE.md – RigNavi für iPad und iPhone
+# CLAUDE.md – Tourakel Navi für iPad und iPhone
 
 Hinweise für Claude Code in diesem Repository. Bedienung und Einrichtung stehen in der `README.md`.
 
@@ -6,16 +6,16 @@ Hinweise für Claude Code in diesem Repository. Bedienung und Einrichtung stehen
 
 - SwiftUI, Mindestversion iOS/iPadOS 16.4. Neuere Schnittstellen nur mit `#available` und Ersatz.
 - Navigation mit Ferrostar, Karte mit MapLibre und OpenFreeMap, Routing ohne Netz mit valhalla-mobile.
-- Server ist der RigAnalyzer (`richy-0815/riganalyzer`). Vorbild für Funktionen ist die Android-App (`richy-0815/rignavi-android`): dort die Logik nachlesen und übertragen.
+- Server ist Tourakel (`richy-0815/tourakel`). Vorbild für Funktionen ist die Android-App (`richy-0815/tourakel-navi`): dort die Logik nachlesen und übertragen.
 - Oberfläche und Ansagen sind deutsch, Einheiten metrisch.
 
 ## Bauen und Testen
 
     ./build.sh
-    cd RigNaviKit && swift test
+    cd TourakelNaviKit && swift test
 
 - `build.sh` baut für den Simulator und führt die Tests aus. Vor jedem Commit muss es ohne Fehler durchlaufen.
-- Reine Logik gehört nach `RigNaviKit`, dort ist sie ohne Gerät testbar.
+- Reine Logik gehört nach `TourakelNaviKit`, dort ist sie ohne Gerät testbar.
 
 ## Architektur
 

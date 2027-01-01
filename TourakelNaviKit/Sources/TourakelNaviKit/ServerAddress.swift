@@ -18,7 +18,8 @@ public enum ServerAddress {
     }
 
     public static func migrate(_ saved: String, old: String, new: String) -> String {
-        guard let o = normalize(old), !o.isEmpty, let n = normalize(new), !n.isEmpty, normalize(saved) == o else { return saved }
+        guard let n = normalize(new), !n.isEmpty, let s = normalize(saved), !s.isEmpty,
+              old.split(separator: " ").contains(where: { normalize(String($0)) == s }) else { return saved }
         return n
     }
 

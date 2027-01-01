@@ -31,4 +31,11 @@ final class ServerAddressTests: XCTestCase {
         XCTAssertEqual(ServerAddress.migrate(old, old: "", new: new), old)
         XCTAssertEqual(ServerAddress.migrate(old, old: old, new: ""), old)
     }
+
+    func testMigrateEveryFormerDefault() {
+        let old = "https://alt.example.org https://uralt.example.org", new = "https://neu.example.org"
+        XCTAssertEqual(ServerAddress.migrate("https://alt.example.org", old: old, new: new), new)
+        XCTAssertEqual(ServerAddress.migrate("https://uralt.example.org/", old: old, new: new), new)
+        for own in ["", "https://tourakel.example.org", new] { XCTAssertEqual(ServerAddress.migrate(own, old: old + " ", new: new), own) }
+    }
 }
